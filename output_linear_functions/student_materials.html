@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>探究一次函数的概念、图象与性质</title><style>:root{--primary:#17A267;--title-color:#14613F;--text:#222222;--muted:#666666;--rule:#D0D4D8;--border:#CBD2D8;--title-size:22.0pt;--body-size:10.5pt}
+/* Copyright 2026 Anthropic, PBC
+   Copyright 2026 Learning Commons
+   SPDX-License-Identifier: Apache-2.0 */
+
+/* Lesson artifact stylesheet — designer-editable.
+   :root vars (--primary, --text, --muted, --rule, --border, --title-size, --body-size)
+   are injected by render_lesson_html.css(). Everything else lives here. */
+
+body{font-family:'Helvetica Neue',Arial,sans-serif;color:var(--text);margin:0;background:#fff}
+.page{max-width:7.1in;margin:0 auto;padding:36pt 24pt;font-size:var(--body-size);line-height:1.55}
+
+/* --- header ------------------------------------------------------------ */
+.hdr{margin-bottom:12pt}
+.eyebrow{color:var(--primary);font-size:9pt;font-weight:700;letter-spacing:1.2pt;text-transform:uppercase}
+.title{color:var(--text);font-size:var(--title-size);font-weight:700;line-height:1.2;letter-spacing:-0.3pt;margin-top:6pt}
+.meta{color:var(--muted);font-size:9pt;margin-top:7pt;line-height:1.5}
+
+/* --- headings ---------------------------------------------------------- */
+.h1{font-size:14pt;font-weight:700;letter-spacing:-0.1pt;border-top:1pt solid var(--rule);
+    padding-top:18pt;margin:24pt 0 12pt;page-break-after:avoid}
+.h2{font-size:12pt;font-weight:700;color:var(--primary);margin:16pt 0 8pt;page-break-after:avoid}
+.h2.phase{display:flex;justify-content:space-between;align-items:baseline}
+.h2 .mins{font-weight:400;font-size:9pt;color:var(--muted)}
+.h3{font-size:10.5pt;font-weight:700;margin:12pt 0 6pt;page-break-after:avoid}
+
+/* --- body -------------------------------------------------------------- */
+p{margin:0 0 8pt}
+.listlabel{margin:10pt 0 2pt}
+ul,ol{margin:0 0 10pt;padding-left:20pt}li{margin:0 0 5pt}
+ul.check{list-style:none;padding-left:4pt}ul.check li:before{content:"\2610  "}
+.instr{color:var(--text);margin:8pt 0 10pt}
+
+/* --- callouts (icon-differentiated, B+W-safe) -------------------------- */
+.co{border:1pt solid var(--border);border-radius:6pt;padding:10pt 12pt;margin:6pt 0 12pt;
+    page-break-inside:avoid}
+.co-label{font-size:9.5pt;margin-bottom:4pt;display:flex;gap:6pt;align-items:baseline}
+.co-icon{font-size:11pt;line-height:1}
+.co.special{border-color:#5BB088}
+.co.task{border-color:#9FB8D8}
+.co.tnote{border-color:#E8C98A}
+.co.snote{border-color:#E8C98A}
+
+/* --- tables ------------------------------------------------------------ */
+table{width:100%;border-collapse:separate;border-spacing:0;margin:4pt 0 14pt;
+      font-size:9pt;line-height:1.45;border:0.6pt solid var(--border);border-radius:6pt;
+      overflow:hidden}
+th,td{border-bottom:0.6pt solid var(--border);border-right:0.6pt solid var(--border);
+      padding:7pt 9pt;text-align:left;vertical-align:top}
+th:last-child,td:last-child{border-right:none}
+tr:last-child td{border-bottom:none}
+tr{page-break-inside:avoid}
+th{background:#F6F8F9;font-weight:700}
+table.headless td:first-child{font-weight:600}
+
+/* --- cards ------------------------------------------------------------- */
+.cards{display:flex;gap:12pt;margin:6pt 0 14pt}
+.card{flex:1;border:0.8pt solid var(--border);border-radius:6pt;padding:10pt 12pt;
+      background:#FAFBFB;page-break-inside:avoid}
+.card-title{font-weight:700;font-size:9.5pt;margin-bottom:4pt}
+.card-body{font-size:9pt}
+
+/* --- worksheet primitives --------------------------------------------- */
+.fillin-row{margin:0 0 10pt}
+.fillin{display:inline-block;border-bottom:0.8pt solid var(--text);height:1.1em;vertical-align:baseline}
+.ans{margin:0 0 14pt}
+.ansline{border-bottom:0.7pt solid #C9CFD4}
+.cols{display:flex;gap:24pt}.cols>div{flex:1;min-width:0}
+
+/* --- registry block types (source_card, number_line) -------------------- */
+.sourcecard{border:0.8pt solid var(--border);border-left:3pt solid var(--primary);
+            border-radius:4pt;padding:9pt 12pt;margin:6pt 0 14pt;page-break-inside:avoid}
+.sourcecard .sc-head{font-size:9.5pt;margin-bottom:5pt}
+.sourcecard .sc-meta{color:var(--muted);font-weight:400}
+.sourcecard .sc-body{font-size:9.5pt;line-height:1.55;white-space:pre-wrap}
+.numberline{margin:10pt 0 18pt;padding:0 8pt}
+.numberline .nl-bar{position:relative;height:28pt;border-top:1.5pt solid var(--text);margin-top:14pt}
+.numberline .nl-tick{position:absolute;top:-6pt;width:0;border-left:1pt solid var(--text);height:10pt}
+.numberline .nl-lab{position:absolute;top:11pt;left:0;transform:translateX(-50%);
+                    font-size:8.5pt;white-space:nowrap}
+.numberline .nl-mark{position:absolute;top:-10pt;width:0;height:0;border-left:5pt solid transparent;
+                     border-right:5pt solid transparent;border-top:8pt solid var(--primary);
+                     transform:translateX(-5pt)}
+.numberline .nl-mlab{position:absolute;top:-22pt;left:0;transform:translateX(-50%);
+                     font-size:8.5pt;font-weight:600;white-space:nowrap;color:var(--primary)}
+
+/* --- misc -------------------------------------------------------------- */
+.pagebreak{page-break-after:always;border:none;margin:0;height:0}
+.footer{color:var(--muted);font-size:8pt;margin-top:20pt}
+
+@media print{.page{padding:0}body{background:#fff}}
+
+/* --- large display tables (K-2 word grids, sort cards) ------------------ */
+table.display-large td{font-size:18pt;font-weight:600;text-align:center;padding:10pt 12pt;letter-spacing:0.5pt}
+</style></head><body><div class="page"><div class="hdr"><div class="eyebrow">八年级数学课堂讲义</div><div class="title">探究一次函数的概念、图象与性质</div><div class="meta">姓名：______ · 班级：______ · 日期：______</div></div><div style="page-break-inside:avoid"><div class="h1"><span>一、情境引入与课堂探究</span></div><div style="page-break-inside:avoid"><div class="co task"><div class="co-label"><span class="co-icon">📌</span><b>探究情境：小明的步行路线</b></div><p style="margin:0">小明从距离学校 3 千米的地方出发，以每小时 2 千米的速度向远离学校的方向步行。设步行时间为 x（小时），距离学校的距离为 y（千米）。<br>(1) 填写表格：当 x = 0 时，y = ______；x = 1 时，y = ______；x = 2 时，y = ______；x = 3 时，y = ______。<br>(2) 写出 y 关于 x 的函数关系式：__________________。<br>(3) 【同桌交流】观察解析式 $y = 2x + 3$，它与正比例函数 $y = 2x$ 有什么区别和联系？</p></div><div class="ans" style="height:90pt"></div></div></div><div class="h1"><span>二、数据对比与图象画法</span></div><table><tr><th>x 的值</th><th>-2</th><th>-1</th><th>0</th><th>1</th><th>2</th></tr><tr><td>y = 2x (正比例函数)</td><td>-4</td><td>-2</td><td>0</td><td>2</td><td>4</td></tr><tr><td>y = 2x + 3 (一次函数)</td><td>1</td><td>3</td><td>3</td><td>5</td><td>7</td></tr><tr><td>y = -x + 2 (一次函数)</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td></tr></table><div style="page-break-inside:avoid"><p>【作图任务】请在直角坐标系中分别画出函数 $y=2x+3$ 与 $y=-x+2$ 的图象，并写出它们与 $y$ 轴的交点坐标。</p><div class="ans" style="height:120pt"></div></div><div style="page-break-inside:avoid"><div class="h1"><span>三、分层巩固练习</span></div><div class="co snote"><div class="co-label"><span class="co-icon">✋</span><b>💡 学习小贴士（描点作图与增减性判定）</b></div><p style="margin:0">1. 确定直线只需两点！最简便的方法是寻找与坐标轴的交点：令 x=0 求出 (0, b)，令 y=0 求出 (x, 0)。<br>2. 判定增减性看 k：k &gt; 0 图像从左到右上升；k &lt; 0 图像从左到右下降。</p></div><div style="page-break-inside:avoid"><p><b>问题 1:</b> 1. 【基础基准题：正斜率与正截距 k&gt;0, b&gt;0】某出租车起步价为 6 元（包含 2 公里），之后每公里收费 2 元。设行驶超出 2 公里的里程为 x（公里），总车费为 y（元）。<br>(1) 写出 y 关于 x 的函数解析式，并指出斜率 k 与 y 轴截距 b 的值。<br>(2) 判断该函数是否为一次函数？为什么？<br>【答题句式框架】：因为解析式符合 y = kx + b 的形式，其中 k = ______，b = ______，所以它______（填“是”或“不是”）一次函数。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><p><b>问题 2:</b> 2. 【几何图象题：正斜率与负截距 k&gt;0, b&lt;0】已知一次函数解析式为 y = 3x - 6。<br>(1) 求该函数图象与 x 轴、y 轴的交点坐标。<br>(2) 在平面直角坐标系中画出直线的示意图，并说明它经过哪几个象限、不经过第几象限。</p><div class="ans" style="height:100pt"></div></div><div style="page-break-inside:avoid"><p><b>问题 3:</b> 3. 【增减性分析：负斜率与正截距 k&lt;0, b&gt;0】一个水池蓄水 40 立方米，每小时排水 5 立方米。设排水时间为 x（小时），剩余水量为 y（立方米）。<br>(1) 写出解析式 y = -5x + 40（注明 x 的实际取值范围）。<br>(2) 随着排水时间 x 的增大，剩余水量 y 是增大还是减小？斜率 k = -5 表达什么实际变化含义？<br>【答题句式框架】：因为斜率 k = -5 &lt; 0，所以随着 x 的增大，y 随之______；k = -5 表示每增加 1 小时，水池蓄水量______（填“增加”或“减少”）5 立方米。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><p><b>问题 4:</b> 4. 【综合坐标判定：负斜率与负截距 k&lt;0, b&lt;0】已知直线解析式为 y = -2x - 4。<br>(1) 判断点 A(-1, -2) 和点 B(2, 0) 是否在该直线上，写出代入验证过程。<br>(2) 该直线不经过第______象限。</p><div class="ans" style="height:90pt"></div></div><div style="page-break-inside:avoid"><p><b>问题 5:</b> 5. 【分段计费应用建模】某市自来水收费标准如下：每月用水不超过 10 吨按每吨 2.5 元收费；超过 10 吨的部分，超出部分按每吨 4 元收费。设每月用水量为 x（吨），应缴水费为 y（元）。<br>(1) 当 0 ≤ x ≤ 10 时，写出 y 关于 x 的函数解析式：__________________。<br>(2) 当 x &gt; 10 时，写出 y 关于 x 的函数解析式（化简）：__________________。<br>(3) 若某户居民本月用水 15 吨，求该户本月应缴水费。<br>【答题句式框架】：当 x = 15 &gt; 10 时，代入解析式 y = 4x - 15，求得 y = ______ 元。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><p><b>问题 6:</b> 6. 【汽车耗油与油箱剩余量建模】某小汽车油箱现有汽油 50 升，行驶时每小时耗油 8 升。设行驶时间为 t（小时），油箱剩余油量为 Q（升）。<br>(1) 写出 Q 关于 t 的函数解析式，并注明自变量 t 的实际取值范围。<br>(2) 绘制该函数的图象，并说明图象与纵轴交点 (0, 50) 和与横轴交点 (6.25, 0) 分别代表什么实际意义？<br>【答题句式框架】：纵轴交点 (0, 50) 表示__________________；横轴交点 (6.25, 0) 表示__________________。</p><div class="ans" style="height:100pt"></div></div><div style="page-break-inside:avoid"><div class="h1"><span>五、数形结合拓展：一次函数与方程/方程组的图象解法</span></div><p>【知识衔接】直线上任意一点的坐标 (x, y) 都是解析式 y = kx + b 的解。利用函数图象，我们可以直观地求解方程与方程组。</p></div><table><tr><th>代数问题 (Algebraic Form)</th><th>几何/图象解释 (Geometric Representation)</th><th>一次函数 y = kx + b 的联系要点</th></tr><tr><td>解一元一次方程 2x - 4 = 0</td><td>求直线 y = 2x - 4 与 x 轴交点的横坐标</td><td>方程 2x - 4 = 0 的解 x = 2，对应直线与 x 轴交点 (2, 0) 的横坐标。</td></tr><tr><td>解一元一次不等式 2x - 4 &gt; 0</td><td>确定直线 y = 2x - 4 位于 x 轴上方的图像部分</td><td>当 x &gt; 2 时，直线位于 x 轴上方（y &gt; 0），故不等式解集为 x &gt; 2。</td></tr><tr><td>解二元一次方程组<br>y = 2x + 1<br>y = -x + 4</td><td>求直线 y = 2x + 1 与直线 y = -x + 4 的交点坐标</td><td>方程组的解 (x = 1, y = 3) 即为两条直线在坐标系中的交点坐标 (1, 3)。</td></tr></table><div style="page-break-inside:avoid"><div class="co task"><div class="co-label"><span class="co-icon">📌</span><b>【图象解法思考题】</b></div><p style="margin:0">在直角坐标系中，直线 l1: y = 2x + 1 与直线 l2: y = -x + 4 相交于点 P。<br>(1) 不求解析式，直接通过观察图象求点 P 的坐标：P(______, ______)。<br>(2) 该点 P 的坐标就是二元一次方程组 2x - y = -1 与 x + y = 4 的______。</p></div><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><div class="h1"><span>六、诊断性自我检测 (Diagnostic Task Bank)</span></div><p>【检测说明】请认真阅读下列选择题，每个选项都代表一种常见的思考方式。请选出你认为正确的选项，并在下方写出你的推导过程。</p><div style="page-break-inside:avoid"><p><b>题目 7:</b> 7. 【诊断性选择题 1：概念与图象性质】<br>已知一次函数解析式为 y = -2x + 6，下列说法中<b>错误</b>的是（   ）。<br>A. 直线与 y 轴的交点坐标为 (0, 6)<br>B. 随着 x 的增大，y 随之减小<br>C. 直线与 x 轴的交点坐标为 (6, 0)<br>D. 直线经过第一、二、四象限</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><p><b>题目 8:</b> 8. 【诊断性选择题 2：解析式求法与点坐标检验】<br>若直线 y = kx + b 经过点 A(1, 4) 且与 y 轴交于点 (0, 2)，则该一次函数的解析式为（   ）。<br>A. y = 2x + 2<br>B. y = 4x + 2<br>C. y = -2x + 6<br>D. y = 2x + 4</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><div class="h1"><span>四、课堂出门考 (Exit Ticket)</span></div><div style="page-break-inside:avoid"><p>【课堂出门考 Exit Ticket】<br>1. 在下列函数解析式中：① y = -1/2 x + 3； ② y = 2x^2 + 1； ③ y = 4/x； ④ y = 6x。<br>(1) 属于一次函数的是：______（填序号）；属于正比例函数的是：______（填序号）。<br>(2) 对于一次函数 y = -1/2 x + 3：<br>a. 斜率 k = ______， y 轴截距 b = ______。<br>b. 当 x 增大时，y 随之______（填“增大”或“减小”）。<br>c. 图象与 y 轴的交点坐标为______。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div></div></body></html>

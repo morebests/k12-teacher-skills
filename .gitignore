@@ -1,0 +1,9 @@
+# OS / editor junk
+.DS_Store
+
+# Microsoft Office temp/lock files
+~$*
+
+# Python bytecode
+__pycache__/
+*.py[cod]

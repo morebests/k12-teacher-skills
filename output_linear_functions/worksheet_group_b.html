@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>一次函数的概念、图象与性质（课堂讲义 - 标准提升 Group B）</title><style>:root{--primary:#1A5276;--title-color:#14613F;--text:#222222;--muted:#666666;--rule:#D0D4D8;--border:#CBD2D8;--title-size:22.0pt;--body-size:10.5pt}
+/* Copyright 2026 Anthropic, PBC
+   Copyright 2026 Learning Commons
+   SPDX-License-Identifier: Apache-2.0 */
+
+/* Lesson artifact stylesheet — designer-editable.
+   :root vars (--primary, --text, --muted, --rule, --border, --title-size, --body-size)
+   are injected by render_lesson_html.css(). Everything else lives here. */
+
+body{font-family:'Helvetica Neue',Arial,sans-serif;color:var(--text);margin:0;background:#fff}
+.page{max-width:7.1in;margin:0 auto;padding:36pt 24pt;font-size:var(--body-size);line-height:1.55}
+
+/* --- header ------------------------------------------------------------ */
+.hdr{margin-bottom:12pt}
+.eyebrow{color:var(--primary);font-size:9pt;font-weight:700;letter-spacing:1.2pt;text-transform:uppercase}
+.title{color:var(--text);font-size:var(--title-size);font-weight:700;line-height:1.2;letter-spacing:-0.3pt;margin-top:6pt}
+.meta{color:var(--muted);font-size:9pt;margin-top:7pt;line-height:1.5}
+
+/* --- headings ---------------------------------------------------------- */
+.h1{font-size:14pt;font-weight:700;letter-spacing:-0.1pt;border-top:1pt solid var(--rule);
+    padding-top:18pt;margin:24pt 0 12pt;page-break-after:avoid}
+.h2{font-size:12pt;font-weight:700;color:var(--primary);margin:16pt 0 8pt;page-break-after:avoid}
+.h2.phase{display:flex;justify-content:space-between;align-items:baseline}
+.h2 .mins{font-weight:400;font-size:9pt;color:var(--muted)}
+.h3{font-size:10.5pt;font-weight:700;margin:12pt 0 6pt;page-break-after:avoid}
+
+/* --- body -------------------------------------------------------------- */
+p{margin:0 0 8pt}
+.listlabel{margin:10pt 0 2pt}
+ul,ol{margin:0 0 10pt;padding-left:20pt}li{margin:0 0 5pt}
+ul.check{list-style:none;padding-left:4pt}ul.check li:before{content:"\2610  "}
+.instr{color:var(--text);margin:8pt 0 10pt}
+
+/* --- callouts (icon-differentiated, B+W-safe) -------------------------- */
+.co{border:1pt solid var(--border);border-radius:6pt;padding:10pt 12pt;margin:6pt 0 12pt;
+    page-break-inside:avoid}
+.co-label{font-size:9.5pt;margin-bottom:4pt;display:flex;gap:6pt;align-items:baseline}
+.co-icon{font-size:11pt;line-height:1}
+.co.special{border-color:#5BB088}
+.co.task{border-color:#9FB8D8}
+.co.tnote{border-color:#E8C98A}
+.co.snote{border-color:#E8C98A}
+
+/* --- tables ------------------------------------------------------------ */
+table{width:100%;border-collapse:separate;border-spacing:0;margin:4pt 0 14pt;
+      font-size:9pt;line-height:1.45;border:0.6pt solid var(--border);border-radius:6pt;
+      overflow:hidden}
+th,td{border-bottom:0.6pt solid var(--border);border-right:0.6pt solid var(--border);
+      padding:7pt 9pt;text-align:left;vertical-align:top}
+th:last-child,td:last-child{border-right:none}
+tr:last-child td{border-bottom:none}
+tr{page-break-inside:avoid}
+th{background:#F6F8F9;font-weight:700}
+table.headless td:first-child{font-weight:600}
+
+/* --- cards ------------------------------------------------------------- */
+.cards{display:flex;gap:12pt;margin:6pt 0 14pt}
+.card{flex:1;border:0.8pt solid var(--border);border-radius:6pt;padding:10pt 12pt;
+      background:#FAFBFB;page-break-inside:avoid}
+.card-title{font-weight:700;font-size:9.5pt;margin-bottom:4pt}
+.card-body{font-size:9pt}
+
+/* --- worksheet primitives --------------------------------------------- */
+.fillin-row{margin:0 0 10pt}
+.fillin{display:inline-block;border-bottom:0.8pt solid var(--text);height:1.1em;vertical-align:baseline}
+.ans{margin:0 0 14pt}
+.ansline{border-bottom:0.7pt solid #C9CFD4}
+.cols{display:flex;gap:24pt}.cols>div{flex:1;min-width:0}
+
+/* --- registry block types (source_card, number_line) -------------------- */
+.sourcecard{border:0.8pt solid var(--border);border-left:3pt solid var(--primary);
+            border-radius:4pt;padding:9pt 12pt;margin:6pt 0 14pt;page-break-inside:avoid}
+.sourcecard .sc-head{font-size:9.5pt;margin-bottom:5pt}
+.sourcecard .sc-meta{color:var(--muted);font-weight:400}
+.sourcecard .sc-body{font-size:9.5pt;line-height:1.55;white-space:pre-wrap}
+.numberline{margin:10pt 0 18pt;padding:0 8pt}
+.numberline .nl-bar{position:relative;height:28pt;border-top:1.5pt solid var(--text);margin-top:14pt}
+.numberline .nl-tick{position:absolute;top:-6pt;width:0;border-left:1pt solid var(--text);height:10pt}
+.numberline .nl-lab{position:absolute;top:11pt;left:0;transform:translateX(-50%);
+                    font-size:8.5pt;white-space:nowrap}
+.numberline .nl-mark{position:absolute;top:-10pt;width:0;height:0;border-left:5pt solid transparent;
+                     border-right:5pt solid transparent;border-top:8pt solid var(--primary);
+                     transform:translateX(-5pt)}
+.numberline .nl-mlab{position:absolute;top:-22pt;left:0;transform:translateX(-50%);
+                     font-size:8.5pt;font-weight:600;white-space:nowrap;color:var(--primary)}
+
+/* --- misc -------------------------------------------------------------- */
+.pagebreak{page-break-after:always;border:none;margin:0;height:0}
+.footer{color:var(--muted);font-size:8pt;margin-top:20pt}
+
+@media print{.page{padding:0}body{background:#fff}}
+
+/* --- large display tables (K-2 word grids, sort cards) ------------------ */
+table.display-large td{font-size:18pt;font-weight:600;text-align:center;padding:10pt 12pt;letter-spacing:0.5pt}
+</style></head><body><div class="page"><div class="hdr"><div class="eyebrow">八年级（初中数学） · CCSS.MATH.CONTENT.8.F.A.3 / 人教版八年级下册</div><div class="title">一次函数的概念、图象与性质（课堂讲义 - 标准提升 Group B）</div><div class="meta">姓名：______ · 班级：______ · 日期：______</div></div><div style="page-break-inside:avoid"><div class="h1"><span>一、 课堂探究：小明的步行路线</span></div><div style="page-break-inside:avoid"><div class="co task"><div class="co-label"><span class="co-icon">📌</span><b>探究情境：小明的步行路线</b></div><p style="margin:0">小明从距离学校 3 千米的地方出发，以每小时 2 千米的速度向远离学校的方向步行。设步行时间为 x（小时），距离学校的距离为 y（千米）。<br>(1) 填写表格：当 x = 0 时，y = ______；x = 1 时，y = ______；x = 2 时，y = ______；x = 3 时，y = ______。<br>(2) 写出 y 关于 x 的函数关系式：__________________。<br>(3) 【同桌交流】观察解析式 y = 2x + 3，它与正比例函数 y = 2x 有什么区别和联系？</p></div><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><div class="h1"><span>二、 巩固练习与图象绘制</span></div><div style="page-break-inside:avoid"><p>1. 某出租车起步价为 6 元（包含 2 公里），之后每公里收费 2 元。设行驶超出 2 公里的里程为 x（公里），总车费为 y（元）。<br>(1) 写出 y 关于 x 的函数解析式，并指出斜率 k 与 y 轴截距 b 的值。<br>(2) 判断该函数是否为一次函数？为什么？</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><p>2. 已知一次函数解析式为 y = 3x - 6。<br>(1) 求该函数图象与 x 轴、y 轴的交点坐标。<br>(2) 在直角坐标系中画出直线的示意图，并说明它经过哪几个象限、不经过第几象限。</p><div class="ans" style="height:220pt"></div></div><div style="page-break-inside:avoid"><p>3. 一个水池蓄水 40 立方米，每小时排水 5 立方米。设排水时间为 x（小时），剩余水量为 y（立方米）。<br>(1) 写出解析式 y = -5x + 40（注明 x 的实际取值范围）。<br>(2) 随着排水时间 x 的增大，剩余水量 y 是增大还是减小？斜率 k = -5 表达什么实际变化含义？</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><p>4. 已知直线解析式为 y = -2x - 4。<br>(1) 判断点 A(-1, -2) 和点 B(2, 0) 是否在该直线上，写出代入验证过程。<br>(2) 该直线不经过第______象限。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div><div style="page-break-inside:avoid"><div class="h1"><span>三、 拓展探究（早期完成者）</span></div><div style="page-break-inside:avoid"><div class="co task"><div class="co-label"><span class="co-icon">📌</span><b>🌟 拓展探究（早期完成者 Anchor Activity）</b></div><p style="margin:0">分段计费一次函数模型：某城市用水实行阶梯水价，按月计算：15 立方米以内（含 15 立方米）按 2.5 元/m³ 收费；超出 15 立方米部分按 4 元/m³ 收费。设月用水量为 x（m³），水费为 y（元）。<br>(1) 当 0 ≤ x ≤ 15 时，写出 y 关于 x 的解析式。<br>(2) 当 x &gt; 15 时，写出 y 关于 x 的解析式，并指出斜率 k 与 y 轴截距 b。<br>(3) 简述斜率 k 从 2.5 变为 4 对应着怎样的实际意义？</p></div><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><div class="h1"><span>四、 课堂出门考 (Exit Ticket)</span></div><div style="page-break-inside:avoid"><p>【课堂出门考 Exit Ticket - 标准检测】<br>1. 下列函数中：① y = -1/2 x + 3； ② y = 2x^2 + 1； ③ y = 4/x； ④ y = 6x。<br>(1) 属于一次函数的是：______；属于正比例函数的是：______。<br>(2) 对于一次函数 y = -1/2 x + 3：斜率 k = ______，截距 b = ______；图象经过第______象限。</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div><div style="page-break-inside:avoid"><p>【反思与总结】回顾今天的学习，你在识别斜率 k 与截距 b 的几何意义时遇到了什么困难？你是如何解决的？</p><div class="ans"><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div><div class="ansline" style="height:22pt"></div></div></div></div></body></html>

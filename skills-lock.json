@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "k12-lesson-differentiation": {
+      "source": "anthropics/k12-teacher-skills",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/k12-lesson-differentiation/SKILL.md",
+      "computedHash": "c0de1daabfd4f2a5929c1a66602082ead0a6ae25eba97c46a8e32f4d0db37bd9"
+    },
+    "k12-lesson-planning": {
+      "source": "anthropics/k12-teacher-skills",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/k12-lesson-planning/SKILL.md",
+      "computedHash": "e10c9806b0db53777a021a66486a96187e850fb170d19f06bca833ced6a64e52"
+    }
+  }
+}
