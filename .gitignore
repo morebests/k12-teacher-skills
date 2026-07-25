@@ -7,3 +7,6 @@
 # Python bytecode
 __pycache__/
 *.py[cod]
+.bmad-loop/runs/
+.bmad-loop/cache/
+.bmad-loop/policy.toml
